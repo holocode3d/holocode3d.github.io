@@ -136,13 +136,65 @@ a {
 }
 
 .byline-container {
-  max-width: 900px;
+  max-width: 1040px;
   gap: 28px;
   justify-content: center;
 }
 
+.byline-authors-layout {
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
 .byline-column {
-  min-width: 220px;
+  min-width: 180px;
+}
+
+.byline-authors {
+  flex: 1 1 640px;
+}
+
+.byline-venue {
+  flex: 0 0 auto;
+}
+
+.author-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 0;
+  line-height: 1.55;
+}
+
+.author-name {
+  white-space: nowrap;
+  font-weight: 600;
+  color: var(--holo-ink);
+  font-size: 1rem;
+}
+
+.author-name sup {
+  margin-left: 1px;
+  color: var(--holo-muted);
+  font-size: 0.72em;
+  font-weight: 600;
+}
+
+.author-affiliations {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin: 10px 0 0;
+  color: var(--holo-muted);
+  font-size: 0.95rem;
+}
+
+.author-affiliations sup {
+  margin-right: 3px;
+  color: var(--holo-muted);
+  font-size: 0.74em;
+  font-weight: 600;
 }
 
 .byline-column h3 {
@@ -646,8 +698,18 @@ a {
   .byline-container {
     flex-direction: column;
     align-items: center;
-    gap: 6px;
+    gap: 14px;
+    padding: 0 12px;
     text-align: center;
+  }
+
+  .byline-authors {
+    flex: 1 1 auto;
+  }
+
+  .author-list,
+  .author-affiliations {
+    justify-content: center;
   }
 
   .page-main {
